@@ -88,11 +88,17 @@ You may still see warnings about mods – those are harmless.
 
 ### Проверка работы
 После запуска откройте `BepInEx/LogOutput.log` – должны быть строки:
+
 [Info : CursorFix] CursorFix: loading...
+
 [Info : CursorFix] CursorFix: patched SettingsHandler.RegisterPage
+
 [Info : CursorFix] CursorFix: patched GlobalInputHandler.CanTakeInput
+
 [Info : CursorFix] CursorFix: patched CursorHandler.Update
+
 [Info : CursorFix] CursorFix: done!
+
 Предупреждения о сломанных модах всё ещё могут быть – это нормально.
 
 ### Важно
