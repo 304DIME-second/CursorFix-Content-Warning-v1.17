@@ -36,10 +36,15 @@ After the July 2024 update, the game removed `Zorro.Settings.BoolSetting`. Mods 
 
 ### Verification
 After launching, check `BepInEx/LogOutput.log` for these lines:
+
 [Info : CursorFix] CursorFix: loading...
+
 [Info : CursorFix] CursorFix: patched SettingsHandler.RegisterPage
+
 [Info : CursorFix] CursorFix: patched GlobalInputHandler.CanTakeInput
+
 [Info : CursorFix] CursorFix: patched CursorHandler.Update
+
 [Info : CursorFix] CursorFix: done!
 
 You may still see warnings about mods – those are harmless.
